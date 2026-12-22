@@ -1,0 +1,43 @@
+[user]
+	name = Dux02
+	email = 116756612+Dux02@users.noreply.github.com
+
+[init]
+	defaultBranch = main
+
+[core]
+	editor = vim
+	excludesfile = ~/.gitignore_global
+	autocrlf = input
+
+[pull]
+	ff = only
+
+[push]
+	autoSetupRemote = true
+
+[fetch]
+	prune = true
+
+[diff]
+	colorMoved = default
+
+[alias]
+	st = status -sb
+	co = checkout
+	sw = switch
+	br = branch
+	lg = log --oneline --graph --decorate -n 20
+
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+
+[credential "https://git.overleaf.com"]
+	provider = generic
+
+# Machine-specific overrides (e.g. work email or Windows editor) live here
+[include]
+	path = ~/.gitconfig.local

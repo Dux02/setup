@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor swap / backup files
+*~
+*.swp
+*.swo
+.vscode/
+
+# Local env / scratch
+.env.local
